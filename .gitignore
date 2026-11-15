@@ -104,6 +104,8 @@ gha-creds-*.json
 
 # Windows Explorer folder settings
 desktop.ini
+# video files
+*.mp4
 
 # Serial capture / build logs from the compass test sketches
 *.log
