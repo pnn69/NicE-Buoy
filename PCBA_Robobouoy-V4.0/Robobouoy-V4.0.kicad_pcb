@@ -33227,7 +33227,7 @@
 			)
 		)
 		(property "Value" "CHRG/DATA"
-			(at -0.254 -6.0528 90)
+			(at 6.096 -6.383 90)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "4bff9042-0bb9-4731-bbda-e42f9ed5e352")
@@ -69820,7 +69820,7 @@
 			)
 		)
 		(property "Value" "0.75V"
-			(at -1.4582 2.159 180)
+			(at -1.3312 2.9718 180)
 			(layer "F.SilkS")
 			(uuid "b2c88b56-b64f-4d57-acc9-570bfda43e7f")
 			(effects
@@ -82979,9 +82979,9 @@
 		)
 	)
 	(gr_text "PWM 5V GND"
-		(at 155.984 86.553 90)
+		(at 155.984 113.731 90)
 		(layer "F.SilkS")
-		(uuid "d9e5455e-306f-4064-a9a4-896513a46c5c")
+		(uuid "72d70b8c-8bb8-4234-be1a-cb95b823b583")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -82990,10 +82990,10 @@
 			)
 		)
 	)
-	(gr_text "PWM 5V GND"
-		(at 155.984 113.731 90)
+	(gr_text "PWM 5V     GND"
+		(at 156.1618 85.7402 90)
 		(layer "F.SilkS")
-		(uuid "72d70b8c-8bb8-4234-be1a-cb95b823b583")
+		(uuid "d9e5455e-306f-4064-a9a4-896513a46c5c")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -83051,7 +83051,7 @@
 		)
 	)
 	(gr_text "NicE Engineering"
-		(at 79.53 118.938 0)
+		(at 76.6598 119.1158 0)
 		(layer "F.SilkS")
 		(uuid "a6f65fed-7bfa-48a9-a432-35f83445accc")
 		(effects
